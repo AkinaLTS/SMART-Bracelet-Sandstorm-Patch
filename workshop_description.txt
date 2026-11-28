@@ -1,0 +1,42 @@
+[h1]S.M.A.R.T Bracelet - Sandstorm SWEP & Firemode Compatibility Patch[/h1]
+
+A lightweight, non-destructive compatibility & enhancement patch for [b]S.M.A.R.T: An Intelligent Bracelet[/b], designed primarily for [b]Sandstorm SWEP Base[/b] while also adding universal firemode display support for major weapon bases.
+
+一个轻量、无侵入式的 [b]S.M.A.R.T 智能战术手环[/b] 兼容与功能扩展补丁，专为适配 [b]Sandstorm SWEP Base（叛乱：沙漠风暴武器底座）[/b] 打造，同时为常见主流武器底座增加了全息快慢机（开火模式）显示支持。
+
+[hr][/hr]
+
+[h2]Features / 主要功能[/h2]
+
+[list]
+[*][b]3D2D Holographic Firemode Display / 全息开火模式显示[/b]
+Integrates seamlessly into the bracelet's wrist ammo projection using Sandstorm's native firemode icons + [i]Bender[/i] font labels ([b]AUTO / 3-BURST / 2-BURST / SEMI / BOLT / PUMP / T1 & T2[/b]), plus tactical pill badges for [b]SAFE[/b] and [b]Underbarrel Launchers (GL - M203 / GP-25 / Masterkey)[/b].
+在手环原版 3D2D 弹药面板下方无缝延伸标尺并显示当前开火模式：复用 Sandstorm 原生快慢机图标搭配手环原版字体，支持全自动、点射、半自动、栓动、泵动及双弹仓切换提示，并为保险（[b]SAFE[/b]）和下挂武器（[b]GL - M203 / GP-25[/b]）提供醒目的全息胶囊徽章。
+
+[*][b]Sandstorm Magazine & Reserve Ammo Fix / 独立弹匣与备弹兼容修复[/b]
+Reads Sandstorm SWEP's magazine pool ([i]GetSpareRounds[/i] & [i]GetMagSize[/i]), fixing the bug where reserve ammo was permanently stuck at [b]0[/b] with a constant flashing [b]EMPTY[/b] alert, and fixing [b]+1[/b] chambered round detection with extended/drum magazines.
+适配 Sandstorm 独立弹匣系统，彻底修复原版手环备弹恒为 [b]0[/b]、常驻闪烁红色 [b]EMPTY[/b] 警告，以及安装扩容弹匣/弹鼓后 [b]+1[/b] 膛内弹显示异常的问题；可选开启剩余弹匣数（[b]MAGS[/b]）显示。
+
+[*][b]Underbarrel Grenade Launcher (UBGL) Support / 下挂榴弹模式兼容[/b]
+Displays total underbarrel grenades in the secondary ammo slot while in rifle mode, and dynamically switches the primary counter to loaded/reserve grenades when entering UBGL mode.
+步枪模式下在副武器弹药栏显示下挂榴弹总数；切入下挂榴弹模式后，主弹药栏自动切换为当前榴弹装填状态与剩余榴弹数。
+
+[*][b]Universal Weapon Base Support / 多武器底座通用快慢机识别[/b]
+Also detects firemodes for [b]ARC9, ArcCW, TacRP, TFA Base, Modern Warfare Base (MWB), CW 2.0, FAS:2[/b], and standard HL2 SWEPs (includes procedural icon fallback if Sandstorm SWEP Base is not mounted).
+顺带支持 ARC9、ArcCW、TacRP、TFA、MWB、CW 2.0、FAS:2 及原版武器的开火模式检测（即使未挂载 Sandstorm 底座也会自动使用几何快慢机图标，不会出现紫黑格）。
+
+[*][b]Stability Fixes / 稳定性修复[/b]
+Prevents Lua errors in the original bracelet addon when tossing disposable launchers (weapon stripped to NULL) or running without [i]VManip[/i].
+修复了丢弃一次性发射器（手中无武器）或未安装 VManip 时原版手环可能出现的客户端报错。
+[/list]
+
+[hr][/hr]
+
+[h2]Customization / 自定义设置[/h2]
+Open Spawnmenu ([b]Q[/b]) -> [b]Utilities[/b] -> [b]S.M.A.R.T Bracelet[/b] -> [b]Compatibility Patch[/b]
+打开 Q 菜单 -> [b]实用工具 (Utilities)[/b] -> [b]S.M.A.R.T Bracelet[/b] -> [b]Compatibility Patch[/b]：
+[list]
+[*]Toggle firemode display, Sandstorm ammo/UBGL compatibility, universal base detection, or spare magazine counter ([b]MAGS[/b]).
+[*]Adjust firemode scale and X / Y offsets freely.
+[*]可独立开关各项兼容功能、剩余弹匣数标签，以及自由调节快慢机 UI 的缩放比例与 X / Y 位置偏移。
+[/list]

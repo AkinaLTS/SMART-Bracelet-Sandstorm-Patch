@@ -1,0 +1,8 @@
+# Unpacked reference Workshop addons (do not commit third-party assets)
+/S.M.A.R.T  An Intelligent Bracelet/
+/Sandstorm SWEP Base/
+
+# Built GMA packages & OS temp files
+*.gma
+Thumbs.db
+.DS_Store
